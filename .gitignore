@@ -1,0 +1,13 @@
+node_modules
+dist
+*.local
+
+# env, build info, OS files
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.DS_Store
+
+# internal notes (not part of the template)
+PLAN.md
