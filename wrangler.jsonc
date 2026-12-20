@@ -1,0 +1,12 @@
+// Cloudflare Workers config: deploys the static build in ./dist as Worker static assets.
+// Used by "npx wrangler deploy" (Cloudflare Workers Builds). Cloudflare Pages ignores this file.
+// "name" must match the Worker's name in the Cloudflare dashboard.
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "nuva-supplement-landing",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
