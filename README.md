@@ -70,3 +70,5 @@ public/images/       product shots, avatars, lifestyle photos
 | Build output directory | `dist` |
 
 It also works on Vercel and Netlify with the same build command and output folder.
+
+**Cloudflare Workers** (Workers Builds, deploy command `npx wrangler deploy`): use build command `npm run build`. [wrangler.jsonc](wrangler.jsonc) already points Wrangler at the build folder. If your Worker has a different name, change `name` in that file to match it.
